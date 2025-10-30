@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Colorful Fun Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Halaman 1 -->
+  <div class="page" id="page1">
+    <h1 class="rainbow-text">🎉 Welcome! 🎉</h1>
+    <p class="clickable bounce" id="startBtn">👉 Please Click Here 👈</p>
+  </div>
+
+  <!-- Halaman 2 -->
+  <div class="page hidden" id="page2">
+    <img src="images/bday.jpeg" alt="Random Image" class="top-img shadow">
+    <h2 class="rainbow-text">Enter the Secret Code</h2>
+    <input type="text" id="codeInput" placeholder="Type code here...">
+    <button id="checkCode" class="fun-btn">Submit</button>
+    <p id="codeMessage" class="message"></p>
+  </div>
+
+  <!-- Halaman 3 -->
+  <div class="page hidden" id="page3">
+    <h1 class="rainbow-text">Mini Google ✨</h1>
+    <input type="text" id="searchBar" placeholder="Search something cute..." class="search-bar">
+    <div class="icons">
+      <div class="icon card" data-target="page4">📘</div>
+      <div class="icon card" data-target="page5">🎮</div>
+      <div class="icon card" data-target="page6">🎵</div>
+    </div>
+  </div>
+
+  <!-- Halaman 4 -->
+  <div class="page hidden" id="page4">
+    <button class="back-btn" data-back="page3">🏠</button> 
+    <h2 class="rainbow-text">📚 Cute Memories</h2>
+    <div class="book-container">
+      <div class="book" id="book">
+        <div class="page-side left">
+          <div class="content">
+            <video src="images/with u.mp4"type="video/mp4" alt="Left" class="book-img"></video>
+            <p class="book-text">Please click here 👆🏻</p>
+          </div>
+        </div>
+        <div class="page-side right">
+          <div class="content">
+            <img src="images/she.jpeg" alt="Right" class="book-img">
+            <p class="book-text">On 30 oktober 2025, she grew up into a teenage girl with the most beautiful smile</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Halaman 5 -->
+  <div class="page hidden" id="page5">
+    <button class="back-btn" data-back="page3">🏠</button> 
+    <h2 class="rainbow-text">🎈 Click the balloon according to the letter 🎈</h2>
+    <p class="bday-message">Collect letters: <strong>S A R T I</strong></p>
+    <div id="gameArea"></div>
+    <p id="collected">Letters collected: </p>
+    <p id="result" class="hidden"></p>
+  </div>
+
+  <!-- Halaman 6 -->
+  <div class="page hidden" id="page6">
+    <button class="back-btn" data-back="page3">🏠</button> 
+    <div class="music-player cute-theme">
+      <h2 class="rainbow-text">🎀 Music Player 🎀</h2>
+      <img src="images/sarti.jpeg" alt="Album Cover" class="album-cover">
+      <h3 id="songTitle">Selamat Ulang Tahun, Sarti</h3>
+      <audio id="audioPlayer" src="Selamat Ulang Tahun Sarti.mp3"></audio>
+      <div class="controls">
+        <button id="prevBtn">⏮</button>
+        <button id="playPauseBtn">▶</button>
+        <button id="nextBtn">⏭</button>
+      </div>
+      <div class="progress-container">
+        <input type="range" id="progressBar" value="0" min="0" max="100">
+      </div>
+      <div class="lyrics">
+        <p>[Verse]</p>
+        <p> Sarti, senyummu manis bagai mentari</p>
+        <p>Menyinari hati yang gelap, penuh arti</p> 
+        <p>Lembut suaramu pelipur lara</p>
+        <p>Seperti pelukan di tengah badai yang melanda</p>
+        <p></p>[Prechorus]
+        <p>Di balik tawa, tersimpan cerita</p>
+        <p>Jiwa kecil rapuh, penuh asa</p>
+        <p>[Chorus]</p>
+        <p>Selamat ulang tahun, Sarti</p>
+        <p>Kau cahaya di hati</p>
+        <p>Tempat kami pulang, rumah yang damai</p>
+        <p>Selamat ulang tahun, Sarti</p>
+        <p>Semoga bahagia tak pernah usai</p>
+        <p>[Verse 2]</p>
+        <p>Kehangatanmu bagaikan pelangi</p>
+        <p>Mewarnai hidup yang kadang sunyi</p>
+        <p>Orang di sekitarmu merasa disayang</p>
+        <p>Hadirkan aura positif, tenang</p>
+        <p>[Bridge]</p>
+        <p>Meski dunia kadang keras menghantam</p>
+        <p>Kau tetap tersenyum, bagai nyala lilin malam</p>
+        <p>Sarti, kau bukti kekuatan cinta</p>
+        <p>Jangan lupa, kau berharga, selalu ada</p>
+        <p>[Chorus]</p>
+        <p>Selamat ulang tahun, Sarti</p>
+        <p>Kau cahaya di hati</p>
+        <p>Tempat kami pulang, rumah yang damai</p>
+        <p>Selamat ulang tahun, Sarti</p>
+        <p>Semoga bahagia tak pernah usai</p>
+        
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
